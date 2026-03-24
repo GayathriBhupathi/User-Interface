@@ -475,11 +475,11 @@ python manage.py runserver
 ```
 http://127.0.0.1:8000/
 ```
-
----
+SCREENSHOT
+Screenshot (1).png
+<img width="1920" height="1080" alt="Screenshot (1)" src="https://github.com/user-attachments/assets/382948fb-8f19-4245-8484-9801a3a22324" />
 
 ## Common Error & Fix
-
 ### `ModuleNotFoundError: No module named 'accounts.forms'`
 
 **Cause:** `forms.py` is not auto-created by Django. You must create it manually.
